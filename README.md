@@ -62,6 +62,10 @@ codex login status    # check which method is active
 codex logout
 ```
 
+> [!IMPORTANT]
+> **At WashU:** sign in with ChatGPT using your **@wustl.edu email** (your WashU ChatGPT Edu account), not a personal
+> account or API key. See [Codex at WashU](https://github.com/washu-ent-ai-training/guide-codex-at-washu).
+
 **Two ways to sign in:**
 
 - **Sign in with ChatGPT.** Uses your ChatGPT plan's included Codex usage. This is **required for Codex Cloud**.

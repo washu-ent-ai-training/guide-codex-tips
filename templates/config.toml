@@ -1,0 +1,44 @@
+# ~/.codex/config.toml: conservative starter config
+# Docs: https://learn.chatgpt.com/docs/config-file/config-basic
+# Precedence: CLI flags > trusted project .codex/config.toml > --profile file > this file
+
+# --- Model ---------------------------------------------------------------
+# Leave `model` unset to use your plan's default, or choose one with /model.
+# model = "<model-name>"
+model_reasoning_effort = "medium"      # levels vary by model
+# review_model = "<model-name>"        # optional: a different model for /review
+
+# --- Safety defaults -----------------------------------------------------
+sandbox_mode    = "workspace-write"    # edit/run only inside the workspace
+approval_policy = "on-request"         # ask before leaving the sandbox or using the network
+web_search      = "cached"             # pre-indexed results; less prompt-injection exposure
+
+# Store login credentials in the OS keychain when available (else ~/.codex/auth.json).
+cli_auth_credentials_store = "auto"
+
+[sandbox_workspace_write]
+network_access = false                 # the default; turn on per project only when needed
+# writable_roots = ["/path/to/extra/dir"]   # prefer this (or --add-dir) over full access
+
+# Don't pass secrets from your shell to the commands Codex runs.
+[shell_environment_policy]
+inherit = "core"                       # trimmed environment (use "all" if tools break)
+ignore_default_excludes = false        # drop vars whose names contain KEY / SECRET / TOKEN
+
+# --- Per-project trust ---------------------------------------------------
+# Repos you didn't write: commands need approval, project config/MCP/rules are skipped.
+# [projects."/absolute/path/to/cloned-repo"]
+# trust_level = "untrusted"
+
+# --- MCP servers (add only what you actually use) -------------------------
+# [mcp_servers.context7]
+# command = "npx"
+# args    = ["-y", "@upstash/context7-mcp"]
+# default_tools_approval_mode = "prompt"
+
+# --- Profiles ------------------------------------------------------------
+# Profiles are SEPARATE files now (Codex 0.134.0+), e.g.:
+#   ~/.codex/readonly.config.toml
+#     sandbox_mode    = "read-only"
+#     approval_policy = "on-request"
+# Use with: codex --profile readonly

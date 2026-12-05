@@ -441,4 +441,4 @@ Official OpenAI documentation, read December 2026:
 ---
 
 <p align="center"><sub><b>DRAFT</b> · WashU IT Enterprise AI · Washington University in St. Louis<br>
-Not affiliated with or endorsed by OpenAI. Read-only; issues and pull requests aren't monitored.</sub></p>
+Not affiliated with or endorsed by OpenAI. Read-only. For WashU internal use; see <a href="LICENSE">LICENSE</a>.</sub></p>

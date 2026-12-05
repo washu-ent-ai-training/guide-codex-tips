@@ -63,8 +63,8 @@ codex logout
 ```
 
 > [!IMPORTANT]
-> **At WashU:** sign in with ChatGPT using your **@wustl.edu email** (your WashU ChatGPT Edu account), not a personal
-> account or API key. See [Codex at WashU](https://github.com/washu-ent-ai-training/guide-codex-at-washu).
+> **At WashU:** sign in with ChatGPT to the **WashU ChatGPT Edu workspace**, not a personal account or API key. A personal
+> account isn't covered by WashU's agreements, even with your @wustl.edu email. See [Codex at WashU](https://github.com/washu-ent-ai-training/guide-codex-at-washu).
 
 **Two ways to sign in:**
 

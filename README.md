@@ -114,6 +114,10 @@ codex --ask-for-approval never "Summarize the current instructions."
 
 A starter is in [`templates/AGENTS.md`](templates/AGENTS.md).
 
+**One file for every agent.** `AGENTS.md` is Codex's native file *and* a cross-tool standard: Claude Code (through
+`@AGENTS.md` in `CLAUDE.md`), GitHub Copilot, and others read it too. If your team uses more than one AI tool, keep
+your shared rules here. See the [AGENTS.md guide](https://github.com/washu-ent-ai-training/guide-agents-md).
+
 ## 3. Approvals and sandboxing
 
 Codex has **two separate controls**:

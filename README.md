@@ -34,7 +34,8 @@ OpenAI's Codex docs have moved: links to `developers.openai.com/codex/...` now r
 
 ## 1. Install and sign in
 
-Pick one install method:
+Pick one install method. The `curl ... | sh` and `irm ... | iex` lines run OpenAI's install script; only run
+them from the official URLs shown.
 
 ```bash
 # macOS / Linux (standalone installer; run it again to update)
@@ -281,9 +282,10 @@ job-wide variable in a job that runs repository code.
 ## 7. MCP servers
 
 MCP (Model Context Protocol) connects Codex to outside tools such as docs search, issue trackers and browsers.
+At WashU, use only MCP servers WashU has enabled or that you fully trust, and pin versions for local servers.
 
 ```bash
-codex mcp add context7 -- npx -y @upstash/context7-mcp
+codex mcp add my-tool -- npx -y some-mcp-server@1.2.3     # pin an exact version
 codex mcp list
 codex mcp login <server-name>     # OAuth, HTTP servers only
 ```

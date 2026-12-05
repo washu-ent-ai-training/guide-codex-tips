@@ -31,9 +31,10 @@ ignore_default_excludes = false        # drop vars whose names contain KEY / SEC
 # trust_level = "untrusted"
 
 # --- MCP servers (add only what you actually use) -------------------------
-# [mcp_servers.context7]
+# Use only servers WashU has enabled or you fully trust; pin an exact version.
+# [mcp_servers.my-tool]
 # command = "npx"
-# args    = ["-y", "@upstash/context7-mcp"]
+# args    = ["-y", "some-mcp-server@1.2.3"]
 # default_tools_approval_mode = "prompt"
 
 # --- Profiles ------------------------------------------------------------
